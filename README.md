@@ -164,3 +164,11 @@ Phase 3 connector implementation is merged to `main` at `7f2be1497e6a8afadaeea50
 Production Phase 3 is still open. The Product Security API/worker deployment contract is versioned under `deploy/`, and production acceptance still requires the real registered GitHub App private-repository E2E documented in `docs/PHASE3_PRODUCTION_RUNTIME.md`. Simulated provider tests do not replace that gate.
 
 No later phase may weaken the documented trust boundaries, data-retention rules, authorization model, ES/EN contract, evidence integrity or regulatory workflow semantics without an explicit architecture/documentation update.
+
+## License / Licencia
+
+Copyright © 2026 Eduardo Yauri. All rights reserved / Todos los derechos reservados.
+
+EN: Original project material is proprietary; public visibility does not grant an open-source license. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for scope and third-party rights.
+
+ES: El material original del proyecto es propietario; la visibilidad pública no concede una licencia de código abierto. Véanse [LICENSE](LICENSE) y [NOTICE](NOTICE) para el alcance y los derechos de terceros.

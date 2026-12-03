@@ -2,6 +2,7 @@
   "name": "@kairoseth/product-security",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "description": "Kairoseth Product Security engine and CRA OS runtime",
   "engines": { "node": ">=22 <23" },
   "type": "module",

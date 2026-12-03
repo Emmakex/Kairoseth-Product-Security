@@ -1,0 +1,31 @@
+Kairoseth Product Security / CRA OS — Third-party notices / Avisos de terceros
+Copyright (c) 2026 Eduardo Yauri (original project material / material original).
+
+EN
+The proprietary notice in LICENSE applies only to original material owned by
+its stated rights holder. Dependencies and other third-party components retain
+their own copyright and license terms. The npm dependency inventory and
+declared license identifiers are recorded in package-lock.json. At the time
+of this notice, declared identifiers include MIT, Apache-2.0, BSD-2-Clause,
+BSD-3-Clause, ISC, MPL-2.0 and BlueOak-1.0.0.
+
+This notice is not a substitute for upstream license texts, attribution or
+source-availability obligations. Before distributing an artifact, review its
+actual included components and preserve applicable upstream notices, license
+texts and any required source availability. This inventory is not a complete
+legal or provenance audit, including for container base images.
+
+ES
+El aviso propietario de LICENSE se aplica únicamente al material original
+cuyos derechos pertenecen al titular indicado. Las dependencias y demás
+componentes de terceros conservan sus propios derechos y condiciones. El
+inventario de dependencias npm y sus identificadores de licencia declarados
+constan en package-lock.json. En la fecha de este aviso incluyen MIT,
+Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, MPL-2.0 y BlueOak-1.0.0.
+
+Este aviso no sustituye los textos de licencia originales ni las obligaciones
+de atribución o disponibilidad del código fuente. Antes de distribuir un
+artefacto, revisar los componentes efectivamente incluidos y conservar los
+avisos, textos y disponibilidad de código fuente exigidos. Este inventario
+no constituye una auditoría jurídica o de procedencia completa, incluidas las
+imágenes base de contenedores.
