@@ -1,5 +1,14 @@
 # Kairoseth Product Security
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Product security and regulatory evidence workflows, including CRA OS.
+>
+> **ES:** Flujos de seguridad de producto y evidencias regulatorias, incluido CRA OS.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **Product Security & CRA OS for products with digital elements**
 
 Kairoseth Product Security is the product-security and regulatory-evidence engine for the Kairoseth ecosystem. Its first compliance solution is **CRA OS**, focused on helping manufacturers and software producers operate Cyber Resilience Act workflows continuously rather than treating compliance as a one-off document exercise.
